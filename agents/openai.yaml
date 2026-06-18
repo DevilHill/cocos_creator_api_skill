@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cocos Creator API"
+  short_description: "Cocos Creator 3.x API lookup helper"
+  default_prompt: "Use $cocos-creator-api to look up Cocos Creator 3.0 API usage and examples."
